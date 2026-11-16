@@ -124,6 +124,8 @@ The emphasis throughout the project will remain on original papers, major theore
 
 Essays, paper notes, and comparisons of theories will be linked here as they are published.
 
+- [A new place for new writing in 2027](/introduction/2026/11/04/welcome.html)
+
 This section will eventually serve as an index to the consciousness writing on **Gliosis**.
 
 ---
