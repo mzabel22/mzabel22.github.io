@@ -20,11 +20,9 @@ A bibliography of my published scholarly work.
 
 **Amin Haghighat Jahromi, Donald A. Barkauskas, Matthew K. Zabel, Aaron Michael Goodman, Garrett Michael Frampton, Mina Nikanjam, Carl K. Hoh, Razelle Kurzrock.** “Relationship between tumor mutational burden and maximum standardized uptake value in 2-[18F]FDG PET (positron emission tomography) scan in cancer patients.” *EJNMMI Research*. 2020; 10(1); 150. [DOI](https://doi.org/10.1186/s13550-020-00732-z) · [PMID](https://pubmed.ncbi.nlm.nih.gov/33296034/)
 
-**Taylor J. Stinnett, V. Y. Reddy, Matthew K. Zabel.** “[Figure, Broca's area. Contributed by Katherine Humphreys].” 2020.
-
 ### 2018
 
-**Xi Li, Flyn Kaida-Yip, Matthew K. Zabel.** “NSAID Use and the Prevention of Alzheimer’s Disease: A Meta-Analysis (P6.184).” *Neurology*. 2018; 90(15_supplement). [DOI](https://doi.org/10.1212/wnl.90.15_supplement.p6.184)
+**Xi Li, Flyn Kaida-Yip, Matthew K. Zabel.** “NSAID Use and the Prevention of Alzheimer’s Disease: A Meta-Analysis (P6.184).” *Neurology*. 2018; 90(15_supplement); P6.184. [DOI](https://doi.org/10.1212/wnl.90.15_supplement.p6.184)
 
 ### 2017
 
@@ -66,8 +64,6 @@ A bibliography of my published scholarly work.
 
 **Matthew K. Zabel, Matthew Schrag, Claudius Mueller, Weidong Zhou, Andrew R. Crofton, Floyd F. Petersen, April Dickson, Wolff M. Kirsch.** “Assessing Candidate Serum Biomarkers for Alzheimer's Disease: A Longitudinal Study.” *Journal of Alzheimer s Disease*. 2012; 30(2); 311–321. [DOI](https://doi.org/10.3233/jad-2012-112012) · [PMID](https://pubmed.ncbi.nlm.nih.gov/22426016/)
 
-**Matthew K. Zabel, Matthew Schrag, Andrew R. Crofton, Spencer Tung, Harry V. Vinters, Wolff M. Kirsch.** “Switch in amyloid clearance mechanisms leads to vascular fragility in cerebral amyloid angiopathy.” *The FASEB Journal*. 2012; 26(S1). [DOI](https://doi.org/10.1096/fasebj.26.1_supplement.920.10)
-
 ### 2011
 
 **Matthew Schrag, Andrew R. Crofton, Matthew K. Zabel, Arshad Jiffry, David Kirsch, April Dickson, Xiao Wen Mao, Harry V. Vinters, Dylan W. Domaille, Christopher J. Chang, Wolff M. Kirsch.** “Effect of Cerebral Amyloid Angiopathy on Brain Iron, Copper, and Zinc in Alzheimer's Disease.” *Journal of Alzheimer s Disease*. 2011; 24(1); 137–149. [DOI](https://doi.org/10.3233/jad-2010-101503) · [PMID](https://pubmed.ncbi.nlm.nih.gov/21187585/)
@@ -84,6 +80,12 @@ A bibliography of my published scholarly work.
 
 ## Book chapters
 
+### 2023
+
+**Taylor J. Stinnett, Vamsi Reddy, Matthew K. Zabel.** “Neuroanatomy, Broca Area.” *PubMed*. 2023. [PMID](https://pubmed.ncbi.nlm.nih.gov/30252352/)
+
+**Marlon L. Bayot, Vamsi Reddy, Matthew K. Zabel.** “Neuroanatomy, Dural Venous Sinuses.” *PubMed*. 2023. [PMID](https://pubmed.ncbi.nlm.nih.gov/29489265/)
+
 ### 2019
 
 **Eileen Ly, A. McLeod-Bryant Stephen, Yasmeen Alhomsy, Asal Homayouni, Joshua Fisher, Kayla Sheehan, Prashanth Venkataraman, Quinto Gesiotto, Matthew Habib, Matthew K. Zabel.** “Amyloidosis: Systems-Based Therapies.” *IntechOpen eBooks*. 2019. [DOI](https://doi.org/10.5772/intechopen.85201)
@@ -91,3 +93,13 @@ A bibliography of my published scholarly work.
 ### 2018
 
 **Aradhana Verma, Matthew K. Zabel.** “Alzheimer’s Disease: Beyond the Neuron.” *InTech eBooks*. 2018. [DOI](https://doi.org/10.5772/intechopen.75510)
+
+## Other scholarly works
+
+### 2020
+
+**Taylor J. Stinnett, V. Y. Reddy, Matthew K. Zabel.** “[Figure, Broca's area. Contributed by Katherine Humphreys].” 2020.
+
+### 2012
+
+**Matthew K. Zabel, Matthew Schrag, Andrew R. Crofton, Spencer Tung, Harry V. Vinters, Wolff M. Kirsch.** “Switch in amyloid clearance mechanisms leads to vascular fragility in cerebral amyloid angiopathy.” *The FASEB Journal*. 2012; 26(S1). [DOI](https://doi.org/10.1096/fasebj.26.1_supplement.920.10)
