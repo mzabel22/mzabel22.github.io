@@ -36,8 +36,12 @@ Are we truly not tinking? I think, not. Excuse the double negative, but Heidegge
 
 I recently listened to an episode of *The* *Very Bad Wizards* podcast where the hosts discussed a paper by Drew Hyland from 1968 called *Why Plato Wrote Dialogues*, and they conclude that the true way of philosophizing— or *thinking*— is done through dialoguing, not through writing. I have yet to read the paper, but the discussion did bring to mind this idea that we are truly not thinking because we are no longer dialoguing as Socrates and Plato and the philosophers of that time were— which is why they were the true and last thinkers. I will look forward to reading that paper and perhaps honing what I think about that idea at another time. And perhaps it will change my mind that we are truly not thinking, despite this thought-provoking time in which we live.
 
+In Agnes Callard's *Open Socrates*, she quotes Socrates in saying the true act of thinking is in dialogue with another, so that your thoughts can be refuted— truly thinking means your thoughts on a matter can be changed. I'm paraphrasing. 
+
 This is an ongoing project, so as I read through my year of philosophy, even this, albeit lame, attempt to understand Heidegger may (or, will hopefully) get revised in the future. 
 
 ## Connections
 
-- Related reading: *Why Plato Wrote Dialogues.* Drew Hyland, 1968. https://www.jstor.org/stable/40236736?seq=1
+- Related reading:
+  *Why Plato Wrote Dialogues.* Drew Hyland, 1968. https://www.jstor.org/stable/40236736?seq=1
+  *Open Socrates*, Agnes Callard
