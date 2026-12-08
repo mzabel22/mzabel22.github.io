@@ -42,6 +42,6 @@ This is an ongoing project, so as I read through my year of philosophy, even thi
 
 ## Connections
 
-- Related reading:
-  *Why Plato Wrote Dialogues.* Drew Hyland, 1968. https://www.jstor.org/stable/40236736?seq=1
-  *Open Socrates*, Agnes Callard
+### Related reading:
+ - *Why Plato Wrote Dialogues.* Drew Hyland, 1968. https://www.jstor.org/stable/40236736?seq=1
+ - *Open Socrates*, Agnes Callard
