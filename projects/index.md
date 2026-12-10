@@ -34,4 +34,4 @@ A journey through the history of great states and institutions that experienced 
 
 A chronological and broad geographic survey of the world wars of the 20th century, the combatants, the politics, the people, and the various fronts.
 
-[View project →](/projects/worldwars/)
+[View project →](/projects/world-wars/)
