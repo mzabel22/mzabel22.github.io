@@ -7,7 +7,7 @@ nav_exclude: true
 
 # World War I
 
-**For World War I, I would use the same structure: one foundational overview, a mostly chronological core, firsthand accounts interspersed throughout, and a few optional deeper studies.** The goal is to understand not only the trenches, but also why the war began, how societies sustained it, why the Central Powers lost, and why the fighting did not produce a durable peace.
+**Structure for studying World War I: one foundational overview, a mostly chronological core, firsthand accounts interspersed throughout, and a few optional deeper studies.** The goal is to understand not only the trenches, but also why the war began, how societies sustained it, why the Central Powers lost, and why the fighting did not produce a durable peace.
 
 These selections balance **scholarship, readability, and complementary coverage** rather than simply collecting the most famous titles.
 
@@ -15,7 +15,7 @@ These selections balance **scholarship, readability, and complementary coverage*
 
 ### Hew Strachan — *The First World War*
 
-**My recommended starting point.** This is a relatively compact, genuinely global introduction that connects the Western Front with the Balkans, Africa, the Ottoman Empire, and the political and economic dimensions of the conflict. It provides the framework needed before moving into individual campaigns. **Choose the standalone single-volume history—not \*The First World War, Volume I: To Arms\*, his much larger academic work.** 
+**Starting point.** This is a relatively compact, genuinely global introduction that connects the Western Front with the Balkans, Africa, the Ottoman Empire, and the political and economic dimensions of the conflict. It provides the framework needed before moving into individual campaigns. **Choose the standalone single-volume history—not \*The First World War, Volume I: To Arms\*, his much larger academic work.** 
 
 **Alternative:** David Stevenson’s ***Cataclysm: The First World War as Political Tragedy***, also published as ***1914–1918: The History of the First World War***. Choose this if you want a longer, more analytical foundation, particularly on political decisions, resources, and the reasons the war continued. I would initially read **Strachan or Stevenson, not both**.
 
@@ -63,7 +63,7 @@ Add this before Clark—or choose it instead if you prefer a wider political and
 
 **Alistair Horne — \*The Price of Glory: Verdun 1916\***
 
-My choice for a focused battle study to accompany Doughty. It brings the campaign’s commanders, soldiers, terrain, and psychological burden into a much tighter frame than a theater-wide history can. 
+For a focused battle study to accompany Doughty. It brings the campaign’s commanders, soldiers, terrain, and psychological burden into a much tighter frame than a theater-wide history can. 
 
 ### For the genuinely global and imperial war
 
@@ -75,15 +75,17 @@ The core syllabus is still weighted toward Europe and the Middle East. This edit
 
 **Adam Tooze — \*The Deluge: The Great War, America and the Remaking of the Global Order, 1916–1931\***
 
-The strongest addition if you want to connect the two syllabi. It examines the emergence of American economic power and the international order that took shape during and after the war. Read it after MacMillan and Gerwarth as a more analytical treatment of the postwar world. 
+The strongest addition to connect the two syllabi. It examines the emergence of American economic power and the international order that took shape during and after the war. Read it after MacMillan and Gerwarth as a more analytical treatment of the postwar world. 
 
-## How I would approach the course
+## Approach to the reading
 
 Keep three questions in view: **Why did leaders choose war? Why did their societies continue fighting? Why did one coalition ultimately prevail?** Those questions connect diplomatic history, battlefield operations, economics, and personal testimony without reducing the conflict to either inevitable catastrophe or meaningless slaughter.
 
 **Start with Strachan → Clark → Tuchman.** That gives you the whole conflict, an interpretation of its origins, and a compelling account of its opening. Then proceed through the national and theater studies, interspersing the firsthand accounts before finishing with victory, the settlement, and the violent aftermath.
 
 ---
+
+
 ---
 
 # World War II
@@ -119,11 +121,11 @@ The sequence is **chronological within broad themes**, not strictly year by year
 | **11** | **Explaining the outcome**                | **Richard Overy — \*Why the Allies Won\***                   | The capstone: revisit the war through industrial capacity, technology, fighting effectiveness, leadership, and coalition strategy. Read it after the narratives so you can evaluate the explanation against events you now understand.  |
 | **12** | **The aftermath in Europe**               | **Keith Lowe — \*Savage Continent: Europe in the Aftermath of World War II\*** | Explores displacement, revenge, ethnic cleansing, institutional collapse, and continuing violence. Ends the syllabus with what victory actually left behind, rather than stopping at surrender.  |
 
-**This is a substantial twelve-book course, not a twelve-month deadline.** I would let the longer operational histories take the time they need rather than impose one book per month.
+**This is a substantial twelve-book course, not a twelve-month deadline.** The longer operational histories will take the time they need rather than impose one book per month.
 
 ## 3. Four short companion readings
 
-These add perspectives that even excellent campaign histories cannot supply. Interleave them rather than saving them all for the end.
+These add perspectives that even excellent campaign histories cannot supply. Interweave them rather than saving them all for the end.
 
 | Read alongside                        | Companion                                                    | What it adds                                                 |
 | ------------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
@@ -134,7 +136,7 @@ These add perspectives that even excellent campaign histories cannot supply. Int
 
 ## 4. The most worthwhile expansions
 
-If you finish the core and want more depth, these are the additions I would prioritize.
+For more depth, these are the additions to prioritize.
 
 **For Nazi Germany’s economic and strategic foundations:** Adam Tooze’s ***The Wages of Destruction: The Making and Breaking of the Nazi Economy***. This is the demanding analytical addition: how resources, rearmament, racial ideology, and Germany’s position relative to the United States shaped the regime’s choices. Place it before *Why the Allies Won*. 
 
@@ -144,9 +146,11 @@ If you finish the core and want more depth, these are the additions I would prio
 
 **For the rise and internal workings of Nazi Germany:** Richard J. Evans’s **Third Reich Trilogy—\*The Coming of the Third Reich\*, \*The Third Reich in Power\*, and \*The Third Reich at War\***. This is a separate, substantial course in the regime itself. Add it if your central question becomes how Nazi Germany emerged, governed, persecuted, and fought. 
 
-## How to use the syllabus
+**For postwar Europe reconstruction to the present:** Tony Judt's **Postwar: A History of Europe since 1945**. A history of postwar Europe covering "Lisbon to Leningrad". 
+
+## Approach to the reading
 
 Keep a map available and record the same three things after each book: **its central argument, the evidence or perspective it adds, and what it leaves outside its scope**. That will help distinguish a compelling narrative from a convincing explanation.
 
-**My recommended starting commitment is Beevor → Mitter → Kershaw.** Those three establish the global framework, give China proper weight, and explain how the war expanded. Then proceed through the rest of the core, adding the shorter firsthand accounts as indicated.
+**Starting commitment is Beevor → Mitter → Kershaw.** Those three establish the global framework, give China proper weight, and explain how the war expanded. Then proceed through the rest of the core, adding the shorter firsthand accounts as indicated.
 
