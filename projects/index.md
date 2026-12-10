@@ -29,3 +29,9 @@ An intellectual survey of psychology as a science of mind and behavior: where it
 A journey through the history of great states and institutions that experienced the proverbial rise and subsequent fall. 
 
 [View project →](/projects/rise&fall/)
+
+## The World Wars
+
+A chronological and broad geographic survey of the world wars of the 20th century, the combatants, the politics, the people, and the various fronts.
+
+[View project →](/projects/worldwars/)
